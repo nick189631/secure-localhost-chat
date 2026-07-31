@@ -188,21 +188,3 @@ be used when starting over.
 Five incorrect password attempts trigger an approximately 30-second account
 lockout. Wait before trying again.
 
-## Privacy and safety
-
-- The application listens on localhost by default. Do not expose it to a
-  classroom network or the public Internet.
-- TLS protects traffic in transit, but the trusted server can read messages
-  while routing them. This is not end-to-end encryption.
-- Messages are not saved. Account information and security-event metadata are
-  stored locally under `data/`.
-- Setup creates private TLS keys under `certs/`.
-- Do not install the generated development CA into an operating system,
-  browser, or organization-wide trust store.
-- Audit logs can contain usernames, user identifiers, loopback addresses,
-  event reasons, and session fingerprints. They exclude passwords, session
-  tokens, password hashes, salts, and message bodies.
-- Never commit, upload, or redistribute a working copy after running it.
-  Share the clean repository or a clean release ZIP so every person generates
-  unique local keys and an empty database.
-- This is an educational demonstration, not a production messaging service.
