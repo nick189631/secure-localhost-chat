@@ -1,4 +1,4 @@
-# Secure Localhost Chat
+#
 
 This is a small educational chat application with user accounts, verified TLS,
 session protection, input validation, and audit logging.
